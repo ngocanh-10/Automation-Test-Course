@@ -1,0 +1,12 @@
+a. Tạo 3 file: file1, file2, file3
+b. git init -> Tạo local repo Git trong folder
+            -> Sinh thư mục ẩn .git
+c. git commit -m "init project"
+-> fail vì chưa git add (chưa ghi nhớ file nên chưa có gì để lưu)
+d. git add file1
+-> Chỉ file1 được đưa vào staging area
+-> file2 và file3 vẫn đang ở Working directory
+e. git commit -m "add file1"         
+-> commit thành công và chỉ tồn tại file1 trong Repository
+f. git commit -m "add file"
+-> fail vì chưa có file mới nào được add
