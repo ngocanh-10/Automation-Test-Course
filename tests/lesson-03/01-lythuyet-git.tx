@@ -1,0 +1,8 @@
+1. git commit --amend
+-> sửa commit gần nhất
+2. git commit --amend -m "message"
+-> sửa message của commit gần nhất
+3. git restore --staged <file>
+-> Bỏ file ra khỏi staging area
+4. git reset HEAD~1
+-> Xóa commit gần nhất. File quay về staging

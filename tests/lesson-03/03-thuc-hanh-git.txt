@@ -1,0 +1,31 @@
+a. Chạy lệnh: git init
+- Local: 
+- Working directory: trống
+- Staging: trống
+- Repository: được tạo nhưng trống
+
+b. Tạo 3 file file1.txt, file2.txt, oops/file3.txt
+- Local: file1.txt, file2.txt, oops/file3.txt
+- Working directory: file1.txt, file2.txt, oops/file3.txt
+- Staging: trống
+- Repository: trống
+
+c. Thêm file .gitignore, thêm vào 2 dòng:
+    c.1: file1.txt
+    c.2: oops/
+- Local: file1.txt, file2.txt, oops/file3.txt
+- Working directory: file1.txt, file2.txt, oops/file3.txt
+- Staging: trống
+- Repository: trống
+
+d. Chạy lệnh: git add .
+- Local: file1.txt, file2.txt, oops/file3.txt
+- Working directory: file1.txt, file2.txt, oops/file3.txt
+- Staging: file2.txt
+- Repository: trống
+
+e. Chạy lệnh: git commit -m"init project"
+- Local: file1.txt, file2.txt, oops/file3.txt
+- Working directory: file1.txt, file2.txt, oops/file3.txt
+- Staging: trống
+- Repository: file2.txt
